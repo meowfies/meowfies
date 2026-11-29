@@ -4,6 +4,6 @@
 </p>
 
 <p align="left">
-<img width="498" height="496" alt="17026" src="https://github.com/user-attachments/assets/ceb3394d-9aa6-4408-8414-64b38d0926bb" />
-<img width="300" height="304" alt="17013" src="https://github.com/user-attachments/assets/0a79f537-3d53-4ac4-9733-1208390c80b1" />
+<img width="450" height="411" alt="17026" src="https://github.com/user-attachments/assets/ceb3394d-9aa6-4408-8414-64b38d0926bb" />
+<img width="310" height="304" alt="17013" src="https://github.com/user-attachments/assets/0a79f537-3d53-4ac4-9733-1208390c80b1" />
 </p>
